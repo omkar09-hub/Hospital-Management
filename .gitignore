@@ -1,0 +1,24 @@
+# Backend
+hospital-backend/target/
+hospital-backend/*.jar
+hospital-backend/.mvn/
+*.class
+
+# Frontend
+hospital-frontend/node_modules/
+hospital-frontend/build/
+hospital-frontend/.env.local
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.DS_Store
+
+# Env
+.env
+*.env.local
+
+# Logs
+*.log
+npm-debug.log*
