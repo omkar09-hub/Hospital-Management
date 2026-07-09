@@ -1,6 +1,19 @@
 # 🏥 Hospital Management System
 
-A full-stack Hospital Management System built with **Spring Boot**, **React.js**, and **MySQL**.
+A full-stack Hospital Management System built with **Spring Boot**, **React.js**, and **MySQL** — featuring role-based authentication, patient & doctor management, appointment booking, prescriptions, and billing.
+
+---
+
+## 📸 Screenshots
+
+### 🔐 Login Page
+![Login](screenshots/login.png)
+
+### 📊 Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 👥 Patient Management
+![Patients](screenshots/patients.png)
 
 ---
 
@@ -27,7 +40,7 @@ A full-stack Hospital Management System built with **Spring Boot**, **React.js**
 
 ---
 
-## ⚙️ Setup
+## ⚙️ Setup & Run
 
 ### Prerequisites
 - Java 8+
@@ -36,28 +49,29 @@ A full-stack Hospital Management System built with **Spring Boot**, **React.js**
 - Node.js 16+
 
 ### 1. Database
-MySQL database `hospital_db` is auto-created on first run.
-
-Update credentials in `hospital-backend/src/main/resources/application.properties`:
+Update your MySQL password in:
+```
+hospital-backend/src/main/resources/application.properties
+```
 ```properties
 spring.datasource.username=root
-spring.datasource.password=your_password
+spring.datasource.password=YOUR_MYSQL_PASSWORD
 ```
 
-### 2. Backend
+### 2. Run Backend
 ```bash
 cd hospital-backend
 mvn spring-boot:run
-# Runs on http://localhost:8080
 ```
+Runs on → **http://localhost:8080**
 
-### 3. Frontend
+### 3. Run Frontend
 ```bash
 cd hospital-frontend
 npm install
 npm start
-# Runs on http://localhost:3000
 ```
+Opens at → **http://localhost:3000**
 
 ---
 
@@ -71,40 +85,23 @@ npm start
 ## 📁 Project Structure
 ```
 Hospital management/
-├── hospital-backend/          # Spring Boot API
-│   ├── src/main/java/com/hospital/
-│   │   ├── controller/        # REST Controllers
-│   │   ├── model/             # JPA Entities
-│   │   ├── repository/        # Spring Data Repos
-│   │   ├── security/          # JWT Auth
-│   │   └── config/            # Security Config
-│   └── src/main/resources/
-│       └── application.properties
-└── hospital-frontend/         # React App
-    └── src/
-        ├── pages/             # Dashboard, Patients, Doctors, etc.
-        ├── components/        # Layout, Sidebar
-        ├── context/           # Auth Context
-        └── services/          # Axios API client
+├── hospital-backend/                  # Spring Boot API
+│   └── src/main/java/com/hospital/
+│       ├── controller/                # REST Controllers
+│       ├── model/                     # JPA Entities
+│       ├── repository/                # Spring Data Repos
+│       ├── security/                  # JWT Auth
+│       └── config/                    # Security Config
+│
+├── hospital-frontend/                 # React App
+│   └── src/
+│       ├── pages/                     # All UI Pages
+│       ├── components/                # Layout, Sidebar
+│       ├── context/                   # Auth Context
+│       └── services/                  # Axios API client
+│
+└── screenshots/                       # App Screenshots
 ```
-
----
-
-## 📸 Screenshots
-
-> Add screenshots to the `/screenshots` folder to display them here.
-
-| Login | Dashboard |
-|-------|-----------|
-| ![Login](screenshots/login.png) | ![Dashboard](screenshots/dashboard.png) |
-
-| Patients | Doctors |
-|----------|---------|
-| ![Patients](screenshots/patients.png) | ![Doctors](screenshots/doctors.png) |
-
-| Appointments | Billing |
-|-------------|---------|
-| ![Appointments](screenshots/appointments.png) | ![Billing](screenshots/billing.png) |
 
 ---
 
@@ -119,3 +116,8 @@ Hospital management/
 | Prescriptions | `GET/POST /api/prescriptions` |
 | Billing | `GET/POST/PATCH /api/bills` |
 | Dashboard | `GET /api/dashboard/stats` |
+
+---
+
+## 👨‍💻 Author
+**Omkar** — [GitHub](https://github.com/omkar09-hub)
